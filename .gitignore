@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+testsense/
+
+# Coverage
+.coverage
+coverage.xml
+htmlcov/
+.cache/
+.tox/
+
+# Logs
+logs/
+*.log
+
+# Environment
+.env
+.env.*
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Test artifacts
+.pytest_cache/
+test.py
+
+# Misc
+*.sqlite3
+*.db
+*.pem
+*.bak
+*.tmp
+*.swp
